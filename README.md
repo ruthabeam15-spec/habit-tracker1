@@ -1,16 +1,44 @@
-# React + Vite
+# Habit Tracker
+A simple and clean React Habit Tracker that allows you to add habits, mark them as completed, and now delete them, with all data saved automatically using localStorage.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Built with React and Vite, this project uses a clean and easy to use interface.
 
-Currently, two official plugins are available:
+Features:
+Add new habits
+Mark habits as completed (green highlight + strikethrough)
+Delete habits using a remove button
+Habits save automatically via localStorage
+Clean and minimal user interface
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Default UI image
+<img width="574" height="435" alt="Screenshot 2025-12-03 145446" src="https://github.com/user-attachments/assets/a5faf789-9acb-455e-99ba-b702bf601485" />
 
-## React Compiler
+completed habit image
+<img width="550" height="370" alt="Screenshot 2025-12-03 150013" src="https://github.com/user-attachments/assets/35542bbc-065f-427d-abd0-2d14dd3f93b5" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+delete button image
+<img width="664" height="519" alt="Screenshot 2025-12-03 144236" src="https://github.com/user-attachments/assets/580a12f1-7127-4fc4-be4a-62b8cd72d170" />
 
-## Expanding the ESLint configuration
+Getting Started:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+npm install
+
+npm run dev
+
+npm run build
+
+
+
+Technologies used:
+
+React, Vite,localStorage,JavaScript,CSS
+
+
+
+
+
+
+
+Future improvements:
+
+add habit streak tracking,add categories for habits,add dark mode
