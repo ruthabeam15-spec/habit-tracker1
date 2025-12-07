@@ -1,5 +1,5 @@
 # Habit Tracker
-https://boisterous-narwhal-46ce8b.netlify.app/
+https://donedaily15.netlify.app/
 
 
 A simple and clean React Habit Tracker that allows you to add habits, mark them as completed, and now delete them, with all data saved automatically using localStorage.
